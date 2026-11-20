@@ -15,3 +15,7 @@ The search index and text you type are processed locally in Chrome and held in m
 Keyline writes the selected URL to the clipboard only when you use its copy command. The explicit web search preference is stored locally. When enabled, a Google search requires ⌘Return or Ctrl+Enter.
 
 When you choose a Google search or use its keyboard shortcut, Chrome opens Google with the search text in the URL. When you open a web address, bookmark or history result, Chrome navigates to that destination. Those services receive ordinary browser requests under their own privacy practices. Chrome’s own browsing history, sync, bookmark storage, and other browser settings continue to apply.
+
+## Chrome Web Store Limited Use
+
+Keyline’s use of information from Chrome APIs complies with the Chrome Web Store User Data Policy, including its Limited Use requirements.
