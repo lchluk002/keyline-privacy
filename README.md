@@ -1,6 +1,6 @@
 # Keyline privacy
 
-This statement covers Keyline version 1.8.0.
+This statement covers Keyline version 1.8.1.
 
 Keyline reads the titles and addresses of open tabs and web bookmarks, bookmark folder names, and tab state such as the active window, recency, pinning, and muting. If you allow tab groups, it also reads their names. It uses this information to rank suggestions, display recently used tabs in the tab switcher, and carry out the browser actions you select.
 
